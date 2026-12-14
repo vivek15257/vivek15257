@@ -1,148 +1,113 @@
-### <div align="center"> 👋 Hello, I'm Vivek Gupta
+<div align="center">
 
-🎓 Aspiring Data Scientist | 💻 Machine Learning Enthusiast | 🌐 Web Developer  
-📍 Mumbai, India | 📧 vivekg1525@gmail.com  
-🌐 [Portfolio](https://portfolio-vivek-gupta-s-projects.vercel.app/)</div>  
-  
+# Hi, I'm Vivek Gupta 👋
 
-- 🔭 I'm a passionate developer with a keen interest in machine learning and data science. I enjoy building projects that solve real-world problems and continuously strive to learn new technologies.
-  
-  
+**AI Software Developer @ Autowhat** · LLM chatbots · Machine Learning · Computer Vision
 
-- ## 📂 Featured Projects
+📍 Mumbai, India &nbsp;·&nbsp; 📧 [vivekg1525@gmail.com](mailto:vivekg1525@gmail.com) &nbsp;·&nbsp; 🌐 [Portfolio](https://portfolio-vivek-gupta-s-projects.vercel.app/)
 
-### 🔬 Machine Learning & Data Science
-- [**Wine Quality Prediction**](https://github.com/vivek15257/Wine-Quality-Prediction): Predicting wine quality using machine learning algorithms.
-- [**Iris Flowers Classification**](https://github.com/vivek15257/Iris-Flowers-Classification-): Classifying iris flowers based on petal and sepal dimensions.
-- [**BharatIntern**](https://github.com/vivek15257/BharatIntern): Projects completed during my internship at BharatIntern.
-### 🌐 Web Development & Dashboards
-- [**Portfolio Website**](https://portfolio-vivek-gupta-s-projects.vercel.app/)  
-  A beautiful, responsive React + Tailwind CSS portfolio showcasing all my work.  
-  
+<a href="https://github.com/vivek15257"><img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/vivekgupta1525/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/vivekgupta00"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://portfolio-vivek-gupta-s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
-- 🐍 Fun Fact: My first machine learning model thought all leaves were "healthy"—even if they were purple.🕵️‍♂️  
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.electronjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/electron-original.svg" alt="Electron" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## 🧑‍💻 About me
 
+I build AI products that people actually use, from LLM-powered chatbots to computer-vision systems.
 
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://www.oracle.com/in/index.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/oracle-original.svg" alt="Oracle" height="50" /></a>  
-<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
-<a href="https://dart.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="50" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" /></a>  
-<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>  
-<a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" /></a>  
-<a href="https://opencv.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" /></a>  
-<a href="https://keras.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/keras.png" alt="Keras" height="50" /></a>  
-<a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-<a href="https://powerbi.microsoft.com/en-us/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power Bi" height="50" /></a>  
-<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="50" /></a>  
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
+- 💼 **AI Software Developer** at **Autowhat Chatbot Service** (Oct 2025 – present), after a year as an AI Software Developer Intern there (Nov 2024 – Nov 2025)
+- 🎓 B.Sc. in **Artificial Intelligence & Machine Learning**, MKES Nagindas Khandwala College, Mumbai University (2022 – 2025)
+- 🔭 Currently working on LLM applications and chatbot development
+- 📜 10+ certifications from AWS, Oracle, HackerRank, Infosys and Forage
+- 🐍 Fun fact: my first ML model thought every leaf was "healthy", even the purple ones 🕵️‍♂️
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🏅 [**Olympics Analytics & AI Insight Bot**](https://github.com/vivek15257/Olympic_) | 120 years of Olympic history in an interactive dashboard, with an LLM chatbot (Llama 3.3 70B via Groq) that answers questions about the data | Python · Streamlit · Plotly · Groq |
+| 🎥 [**Violence Detection System**](https://github.com/vivek15257/Violence_detection) | Real-time detection of fights, fire and car crashes in video streams | Python · OpenCV · Deep Learning |
+| 🔎 [**Product Search Engine**](https://github.com/vivek15257/final_project) | Content-based recommender that returns the 10 most similar electronics products | Scikit-learn · NLP · Streamlit |
+| 🕸️ [**Pet Business Scraper**](https://github.com/vivek15257/pet-business-scrape) | Scrapes pet businesses in Mumbai from Google Maps into clean CSVs | Python · Selenium · Pandas |
+| ❤️ [**Disease Prediction**](https://github.com/vivek15257/codealphatask4) | Predicts heart-disease risk from patient records (best model ≈ 97% accuracy) | Scikit-learn · Pandas |
+| ✍️ [**Handwritten Character Recognition**](https://github.com/vivek15257/codealphatask3) | CNN that recognises handwritten characters, trained with data augmentation | TensorFlow · Keras |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- 💳 [**Credit Scoring Model**](https://github.com/vivek15257/codealphatask1): predicts loan creditworthiness, benchmarking Logistic Regression, SVM, KNN and Random Forest
+- 🏠 [**House Price Prediction**](https://github.com/vivek15257/BharatIntern): linear regression on area, bedrooms and age (R² ≈ 0.85)
+- 🍷 [**Wine Quality Prediction**](https://github.com/vivek15257/Wine-Quality-Prediction): predicts wine quality from chemical properties
+- 🌸 [**Iris Flowers Classification**](https://github.com/vivek15257/Iris-Flowers-Classification-): compares classification algorithms on the Iris dataset
+- 👥 [**Collaborative Filtering System**](https://github.com/vivek15257/Simple-Collaborative-Filtering): user-based recommendation engine in PHP and MySQL
+- 🌐 [**Portfolio Website**](https://portfolio-vivek-gupta-s-projects.vercel.app/): React + TypeScript + Tailwind CSS
+
+</details>
+
+---
+
+## 🛠️ Tech stack
+
+**AI & Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv" alt="AI and ML" />
+
+<img src="https://img.shields.io/badge/LLMs-111827?style=flat-square&logo=openai&logoColor=white" alt="LLMs" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
+
+**Data Science & BI**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square" alt="Tableau" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,postgres,mysql,firebase" alt="Backend and databases" />
+
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,bootstrap,electron,flutter,dart,kotlin" alt="Frontend and mobile" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,bash,powershell,selenium,ai" alt="Cloud, DevOps and tools" />
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vivek15257&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek15257&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=vivek15257&hide_border=true&theme=transparent" alt="GitHub streak" />
+
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+<div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=vivek15257&style=flat-square&label=Profile+views" alt="Profile views" />
+&nbsp;
+<a href="https://www.buymeacoffee.com/vivek15257"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
 
-### DevOps  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
+<sub>Made with ☕ by Vivek Gupta</sub>
+
 </div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://github.com/https://github.com/vivek15257" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vivekgupta1525/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.kaggle.com/https://www.kaggle.com/vivekgupta00" target="_blank">
-<img src=https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white alt=kaggle style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek15257&hide_border=true&layout=compact" align="center" /></div>  
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=vivek15257&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-
-
-<br/>  
-
-  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=vivek15257&&style=flat-square" align="center" />
-</div>  
-  
-
-<br/>  
-
-<div align="center">
-            <a href="https://www.buymeacoffee.com/vivek15257" target="_blank" style="display: inline-block;">
-                <img
-                    src="https://img.shields.io/badge/Donate-Buy%20Me%20A%20Coffee-orange.svg?style=flat-square&logo=buymeacoffee" 
-                    align="center"
-                />
-            </a></div>
-<br />
-
-----
-<div align="center">Made by Vivek Gupta</a></div>
